@@ -38,6 +38,7 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 * subtasks
 * settings
 * columns
+* comments
 
 ### Khanban Models
 
@@ -47,3 +48,4 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 * Subtask
 * Setting
 * Column
+* Comment
