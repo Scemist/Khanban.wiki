@@ -39,6 +39,10 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 * settings
 * columns
 * comments
+* attachments
+* images
+* tags
+* categories
 
 ### Khanban Models
 
@@ -49,3 +53,7 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 * Setting
 * Column
 * Comment
+* Attachment
+* Image
+* Tag
+* Category
