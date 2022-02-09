@@ -8,6 +8,17 @@ https://app.quickdatabasediagrams.com/
 
 Código do arquivo no site
 ```
+project_settings
+-
+id int pk
+project_id FK - projects.id
+
+user_settings
+-
+id int pk
+user_id FK - users.id
+notifications bool
+
 users
 -
 id int pk
@@ -55,4 +66,10 @@ categories
 id int pk
 name text
 description text
+
+images
+-
+id int pk
+path text
+user FK - users.id
 ```
