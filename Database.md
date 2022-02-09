@@ -33,43 +33,52 @@ name text
 description text
 owner_id FK >-< users.id
 
+columns
+-
+id int pk
+name string
+position int
+project_id FK >- projects.id
+
 tasks
 -
 id int pk
 description text
+position int
 designated_id FK >- users.id
-project_id FK >- projects.id
+column_id FK >- columns.id
 tag_id FK >- tags.id
-categorie_id FK >- categories.id
+category_id FK >- categories.id
 
 subtasks
 -
 id int pk
-description text
+description string
 task_id FK >- tasks.id
 
 comments
 -
 id int pk
-text text
+content text
 task_id FK >- tasks.id
 user_id FK >- users.id
 
 tags
 -
 id int pk
-name text
-description text
+name string
+description string
 
 categories
 -
 id int pk
-name text
-description text
+name string
+description string
 
 images
 -
 id int pk
-path text
+path string
 user FK - users.id
 ```
+> Todas as tabelas tem o _created_at_ e _modified_at_
