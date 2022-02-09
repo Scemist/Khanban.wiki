@@ -1,4 +1,4 @@
-
+![Sumiu](https://github.com/Scemist/Khanban/blob/master/storage/app/public/khanban_erd.png)
 
 # Database in QuickDataBase
 
