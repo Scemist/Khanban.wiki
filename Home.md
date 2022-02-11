@@ -26,34 +26,38 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 * UserController
 * AuthController
 * ProjectController
-* TaskController
-* SubtaskController
-* SettingControler
+  * TaskController
+    * SubtaskController
+  * CommentsController
 
 ### Khanban Tables
 
 * users
 * projects
-* tasks
-* subtasks
-* settings
+* projects_users
 * columns
-* comments
-* attachments
-* images
+* tasks
 * tags
 * categories
+* comments
+* subtasks
+* images
+* attachments
+* user_settings
+* project_settings
 
 ### Khanban Models
 
 * User
 * Project
-* Task
-* Subtask
-* Setting
+* ProjectUser
 * Column
-* Comment
-* Attachment
-* Image
+* Task
 * Tag
 * Category
+* Comment
+* Subtask
+* Image
+* Attachment
+* UserSetting
+* ProjectSetting
