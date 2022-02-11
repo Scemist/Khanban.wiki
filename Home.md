@@ -21,7 +21,9 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
   * Tarefa
   * Preferencias do Projeto
 
-# Estrutura de Controllers e Tabelas no Banco e Models
+# Estrutura de Dados
+
+## Controllers
 
 * UserController
 * AuthController
@@ -29,6 +31,8 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
   * TaskController
     * SubtaskController
   * CommentsController
+
+## Tabelas e Models
 
 | Tables           | Models         |
 |------------------|----------------|
