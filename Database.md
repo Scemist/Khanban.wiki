@@ -7,7 +7,7 @@ https://app.quickdatabasediagrams.com/
 ## Arquivo
 
 Código do arquivo no site
-```
+```sql
 project_settings
 -
 id int pk
@@ -44,6 +44,7 @@ tasks
 -
 id int pk
 description text
+reference string
 position int
 color string
 designated_id FK >- users.id
@@ -86,4 +87,4 @@ id int pk
 path string
 user FK - users.id
 ```
-> Todas as tabelas tem o _created_at_ e _modified_at_
+**Obs:** _Todas as tabelas têm as colunas **created_at** e **modified_at**_
