@@ -31,7 +31,7 @@ projects
 id int pk
 name text
 description text
-owner_id FK >-< users.id
+owner_id FK >- users.id
 
 columns
 -
@@ -48,9 +48,9 @@ reference string
 position int
 color string
 designated_id FK >- users.id
-column_id FK >- columns.id
 tag_id FK >- tags.id
 category_id FK >- categories.id
+column_id FK >- columns.id
 
 subtasks
 -
@@ -85,6 +85,13 @@ images
 -
 id int pk
 path string
-user FK - users.id
+task_id FK >- tasks.id
+user_id FK - users.id
+
+projects_users
+-
+id int pk
+user_id FK - users.id
+project_id FK - projects.id
 ```
 **Obs:** _Todas as tabelas têm as colunas **created_at** e **modified_at**_
