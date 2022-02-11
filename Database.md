@@ -45,6 +45,7 @@ tasks
 id int pk
 description text
 position int
+color string
 designated_id FK >- users.id
 column_id FK >- columns.id
 tag_id FK >- tags.id
@@ -54,6 +55,8 @@ subtasks
 -
 id int pk
 description string
+stage int
+position int
 task_id FK >- tasks.id
 
 comments
@@ -68,12 +71,14 @@ tags
 id int pk
 name string
 description string
+color string
 
 categories
 -
 id int pk
 name string
 description string
+color string
 
 images
 -
