@@ -23,29 +23,20 @@ Semanticamente visual podemos separar o sistema em três ambientes; a página de
 
 # Estrutura de Dados
 
-## Controllers
+## Tables, Models & Controlles
 
-* UserController
-* AuthController
-* ProjectController
-  * TaskController
-    * SubtaskController
-  * CommentsController
-
-## Tabelas e Models
-
-| Tables           | Models         |
-|------------------|----------------|
-| users            | User           |
-| projects         | Project        |
-| projects_users   | ProjectUser    |
-| columns          | Column         |
-| tasks            | Task           |
-| tags             | Tag            |
-| categories       | Category       |
-| comments         | Comment        |
-| subtasks         | Subtask        |
-| images           | Image          |
-| attachments      | Attachment     |
-| user_settings    | UserSetting    |
-| project_settings | ProjectSetting |
+| Tables           | Models         | Controllers              |
+|------------------|----------------|--------------------------|
+| users            | User           | UserController           |
+| projects         | Project        | ProjectController        |
+| projects_users   |                |                          |
+| columns          | Column         | ColumnController         |
+| tags             | Tag            | TagController            |
+| categories       | Category       | CategoryController       |
+| tasks            | Task           | TaskController           |
+| comments         | Comment        | CommentController        |
+| subtasks         | Subtask        | SubtaskController        |
+| images           | Image          | ImageController          |
+| files            | File           | FileController           |
+| user_settings    | UserSetting    | UserSettingController    |
+| project_settings | ProjectSetting | ProjectSettingController |
